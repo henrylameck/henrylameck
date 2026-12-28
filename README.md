@@ -40,4 +40,3 @@ Based on my Masters module, *Programming for Computational Science and Engineeri
 
 ---
 
-<p align="center"><i>Learning step by step, one commit at a time.</i></p>
