@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Henry Lameck 👋
 
-<!--
-**henrylameck/henrylameck** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Masters student at the Dar es Salaam Institute of Technology (DIT), Tanzania. I'm building my skills in Python, data science and scientific computing.
 
-Here are some ideas to get you started:
+## 🌱 What I'm learning now
+- Python fundamentals with Jupyter and Anaconda
+- Version control with Git and GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 What's next
+- Data analysis: NumPy, pandas, SciPy, Matplotlib
+- Statistics and machine learning: statsmodels, scikit-learn
+- High-performance computing: C++, OpenMP, MPI
+
+## 🛠️ Tools
+Python, Jupyter, Anaconda, Git, VS Code
